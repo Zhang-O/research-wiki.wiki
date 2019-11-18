@@ -1,2 +1,2 @@
-Welcome to the research-wiki wiki!
-==================================
+Welcome to the research-wiki!
+=============================
